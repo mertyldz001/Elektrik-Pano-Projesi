@@ -1,0 +1,6 @@
+{
+  "name": "Elektrik Panosu Tasarim ve Kablolama Simulatoru",
+  "description": "Adim adim elektrik panosu dizayni, DIN rayi yerlesimi, kompanent montaji ve interaktif terminal kablolamasi saglayan egitim ve simulasyon uygulamasi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
